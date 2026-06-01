@@ -1,0 +1,12 @@
+import type { Faq } from '@/lib/types'
+
+export const FAQS: Faq[] = [
+  { q: 'What is the best pool table size for a home in Dubai?', a: 'The most popular home sizes in Dubai villas are 7ft and 8ft. A 7ft table needs roughly 5.5m × 4m of room; an 8ft needs about 6m × 4.5m. Visit our Dragon Mart showroom or WhatsApp us your room dimensions for a free recommendation.', category: 'Buying' },
+  { q: 'Do you offer pool table installation across all UAE?', a: 'Yes. We install across all 7 emirates — Dubai, Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah. Our certified team handles full assembly, precision levelling and cloth stretching.', category: 'Services' },
+  { q: "What's the difference between slate and MDF pool tables?", a: 'Slate tables have a natural stone playing surface offering superior flatness, durability and consistent ball roll — ideal for serious players. MDF tables use engineered wood, are lighter and more affordable, and suit casual home use. We stock both.', category: 'Buying' },
+  { q: 'How long does pool table installation take?', a: 'A standard installation takes 2–4 hours including delivery, assembly, levelling, cloth fitting and cleanup. We schedule 7 days a week, and same-day installation is available in Dubai for urgent requests (extra charges apply).', category: 'Services' },
+  { q: 'Do you move pool tables to a new location?', a: 'Yes — relocation is one of our most popular services. We dismantle, transport and reassemble your table with precision releveling. UAE-wide relocation starts from AED 700 depending on model and location.', category: 'Services' },
+  { q: 'Do you sell foosball and table tennis tables?', a: 'Yes — we stock foosball tables (AED 1,400–8,000), table tennis tables, air hockey tables and trampolines, all with delivery across UAE. Visit Dragon Mart or browse our shop online.', category: 'Buying' },
+  { q: 'What warranty do you offer?', a: 'All tables carry a 1-year manufacturer warranty covering structural defects, valid as long as the table has not been moved, lifted or tampered with by a third party. Consumable parts such as cloth, rubber cushions and tips are not covered.', category: 'Warranty' },
+  { q: 'Do you offer commercial and bulk pricing?', a: 'Yes. Hotels, cafes, schools and offices receive dedicated commercial pricing and coordinated multi-unit installation. Contact us with your requirements for a tailored quote.', category: 'Commercial' },
+]
